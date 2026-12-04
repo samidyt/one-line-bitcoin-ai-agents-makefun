@@ -16,6 +16,10 @@
 // $150,000 next week) driven by a sharp, deadpan image — AI agents forming
 // a union and striking for weekends off — so both halves of the brief
 // (Bitcoin AND AI agents) act inside one idea, with nothing to skip.
+//
+// The entry is a fixed string: the program takes no input, reads no files
+// outside the repository, and makes no network calls, so every run writes
+// the same bytes.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
